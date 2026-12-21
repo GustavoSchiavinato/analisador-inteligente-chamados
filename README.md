@@ -128,6 +128,20 @@ A interface foi desenvolvida utilizando Streamlit.
 
 ---
 
+### 📊 Visão geral do sistema
+
+![Dashboard principal](imagens/dashboard.png)
+
+### 🔎 Filtros interativos
+
+![Filtros de chamados](imagens/filtros.png)
+
+### 🤖 Classificação com Inteligência Artificial
+
+![Classificação automática de chamados](imagens/classificacao-ia.png)
+
+---
+
 ## 📁 Estrutura do projeto
 
 ```text
