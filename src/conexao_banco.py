@@ -1,8 +1,16 @@
+import os
 import pyodbc
 
 # Configuracoes do banco de dados
-SERVIDOR = r".\SQLEXPRESS"
-BANCO = "DB_Chamados_IA"
+SERVIDOR = os.getenv(
+    "SQL_SERVER",
+    r".\SQLEXPRESS"
+)
+
+BANCO = os.getenv(
+    "SQL_DATABASE",
+    "DB_Chamados_IA"
+)
 
 def conectar_banco():
 
@@ -12,7 +20,7 @@ def conectar_banco():
         f"DATABASE={BANCO};"
         "Trusted_Connection=yes;"
         "Encrypt=yes;"
-        "TrustServerCertificate=yes;"
+        "TrustServerCertificate=no;"
     )
 
     return conexao
