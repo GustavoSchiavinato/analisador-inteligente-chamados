@@ -1,0 +1,11 @@
+id,descricao,categoria,prioridade,status
+1001,Erro ao emitir nota fiscal no ERP,ERP,Alta,Aberto
+1002,Usuario nao consegue acessar o sistema, Acesso,Media,Aberto
+1003,Erro de conexao com SQL Server,Banco de Dados,Alta,Em andamento
+1004,Relatorio financeiro nao apresenta valores,ERP,Media,Aberto
+1005,Sistema apresenta lentidao,Performance,Alta,Em andamento
+1006,Usuario esqueceu a senha,Acesso,Baixa,Fechado
+1007,Erro ao integrar pedidos no ERP,Integracao,Alta,Aberto
+1008,Falha na atualizacao de estoque,ERP,Alta,Em andamento
+1009,Consulta SQL apresenta erro,Banco de Dados,Media,Aberto
+1010,Usuario solicita permissao de acesso,Acesso,Baixa,Fechado

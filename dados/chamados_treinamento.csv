@@ -1,0 +1,201 @@
+id,descricao,categoria
+2067,Durante o atendimento foi relatado: Acesso negado ao sistema,Acesso
+2188,Setor solicitante identificou: Aplicacao congela durante operacao,Performance
+2102,Equipe de suporte registrou: Problema na integridade dos dados,Banco de Dados
+2194,Equipe de suporte registrou: Sistema fica lento em horario de pico,Performance
+2112,Setor solicitante identificou: Falha na restauracao do banco,Banco de Dados
+2122,Equipe de suporte registrou: Falha na integracao com API,Integracao
+2014,Equipe de suporte registrou: Erro na movimentacao de estoque,ERP
+2003,Durante o atendimento foi relatado: Erro ao emitir nota fiscal,ERP
+2065,Usuario informou: Acesso negado ao sistema,Acesso
+2045,Usuario informou: Senha expirada,Acesso
+2137,Usuario informou: Dados nao chegam ao sistema externo,Integracao
+2171,Durante o atendimento foi relatado: Aplicacao apresenta travamentos,Performance
+2129,Usuario informou: Erro na comunicacao entre sistemas,Integracao
+2077,Usuario informou: Usuario nao consegue entrar no portal,Acesso
+2159,Durante o atendimento foi relatado: Erro na transferencia de arquivos,Integracao
+2168,Setor solicitante identificou: Relatorio demora para carregar,Performance
+2046,Equipe de suporte registrou: Senha expirada,Acesso
+2131,Durante o atendimento foi relatado: Erro na comunicacao entre sistemas,Integracao
+2031,Durante o atendimento foi relatado: Problema no cadastro de produtos,ERP
+2004,Setor solicitante identificou: Erro ao emitir nota fiscal,ERP
+2160,Setor solicitante identificou: Erro na transferencia de arquivos,Integracao
+2016,Setor solicitante identificou: Erro na movimentacao de estoque,ERP
+2043,Durante o atendimento foi relatado: Usuario nao consegue fazer login,Acesso
+2127,Durante o atendimento foi relatado: Pedidos nao sincronizam,Integracao
+2187,Durante o atendimento foi relatado: Aplicacao congela durante operacao,Performance
+2163,Durante o atendimento foi relatado: Sistema apresenta lentidao,Performance
+2048,Setor solicitante identificou: Senha expirada,Acesso
+2111,Durante o atendimento foi relatado: Falha na restauracao do banco,Banco de Dados
+2006,Equipe de suporte registrou: Falha ao cadastrar fornecedor,ERP
+2195,Durante o atendimento foi relatado: Sistema fica lento em horario de pico,Performance
+2038,Equipe de suporte registrou: Erro na baixa de titulos,ERP
+2123,Durante o atendimento foi relatado: Falha na integracao com API,Integracao
+2013,Usuario informou: Erro na movimentacao de estoque,ERP
+2037,Usuario informou: Erro na baixa de titulos,ERP
+2154,Equipe de suporte registrou: Integracao de estoque interrompida,Integracao
+2070,Equipe de suporte registrou: Problema com perfil de usuario,Acesso
+2062,Equipe de suporte registrou: Falha ao redefinir senha,Acesso
+2196,Setor solicitante identificou: Sistema fica lento em horario de pico,Performance
+2033,Usuario informou: Falha ao gerar relatorio contabil,ERP
+2173,Usuario informou: Tela demora para responder,Performance
+2172,Setor solicitante identificou: Aplicacao apresenta travamentos,Performance
+2061,Usuario informou: Falha ao redefinir senha,Acesso
+2011,Durante o atendimento foi relatado: Problema no fechamento financeiro,ERP
+2145,Usuario informou: Falha no processamento de mensagens,Integracao
+2161,Usuario informou: Sistema apresenta lentidao,Performance
+2053,Usuario informou: Erro de autenticacao,Acesso
+2126,Equipe de suporte registrou: Pedidos nao sincronizam,Integracao
+2107,Durante o atendimento foi relatado: Erro ao realizar backup do banco,Banco de Dados
+2074,Equipe de suporte registrou: Login nao reconhecido,Acesso
+2114,Equipe de suporte registrou: Consulta SQL retorna erro,Banco de Dados
+2106,Equipe de suporte registrou: Erro ao realizar backup do banco,Banco de Dados
+2096,Setor solicitante identificou: Erro em procedimento armazenado,Banco de Dados
+2104,Setor solicitante identificou: Problema na integridade dos dados,Banco de Dados
+2146,Equipe de suporte registrou: Falha no processamento de mensagens,Integracao
+2044,Setor solicitante identificou: Usuario nao consegue fazer login,Acesso
+2001,Usuario informou: Erro ao emitir nota fiscal,ERP
+2162,Equipe de suporte registrou: Sistema apresenta lentidao,Performance
+2193,Usuario informou: Sistema fica lento em horario de pico,Performance
+2017,Usuario informou: Pedido nao aparece no ERP,ERP
+2081,Usuario informou: Erro de conexao com SQL Server,Banco de Dados
+2103,Durante o atendimento foi relatado: Problema na integridade dos dados,Banco de Dados
+2039,Durante o atendimento foi relatado: Erro na baixa de titulos,ERP
+2157,Usuario informou: Erro na transferencia de arquivos,Integracao
+2177,Usuario informou: Sistema apresenta consumo elevado de memoria,Performance
+2136,Setor solicitante identificou: Falha na integracao de notas fiscais,Integracao
+2079,Durante o atendimento foi relatado: Usuario nao consegue entrar no portal,Acesso
+2116,Setor solicitante identificou: Consulta SQL retorna erro,Banco de Dados
+2020,Setor solicitante identificou: Pedido nao aparece no ERP,ERP
+2015,Durante o atendimento foi relatado: Erro na movimentacao de estoque,ERP
+2178,Equipe de suporte registrou: Sistema apresenta consumo elevado de memoria,Performance
+2147,Durante o atendimento foi relatado: Falha no processamento de mensagens,Integracao
+2180,Setor solicitante identificou: Sistema apresenta consumo elevado de memoria,Performance
+2066,Equipe de suporte registrou: Acesso negado ao sistema,Acesso
+2085,Usuario informou: Falha ao executar consulta SQL,Banco de Dados
+2166,Equipe de suporte registrou: Relatorio demora para carregar,Performance
+2047,Durante o atendimento foi relatado: Senha expirada,Acesso
+2105,Usuario informou: Erro ao realizar backup do banco,Banco de Dados
+2080,Setor solicitante identificou: Usuario nao consegue entrar no portal,Acesso
+2055,Durante o atendimento foi relatado: Erro de autenticacao,Acesso
+2197,Usuario informou: Processo demora para finalizar,Performance
+2086,Equipe de suporte registrou: Falha ao executar consulta SQL,Banco de Dados
+2119,Durante o atendimento foi relatado: Erro de transacao no banco de dados,Banco de Dados
+2110,Equipe de suporte registrou: Falha na restauracao do banco,Banco de Dados
+2134,Equipe de suporte registrou: Falha na integracao de notas fiscais,Integracao
+2143,Durante o atendimento foi relatado: Erro no envio de informacoes,Integracao
+2034,Equipe de suporte registrou: Falha ao gerar relatorio contabil,ERP
+2019,Durante o atendimento foi relatado: Pedido nao aparece no ERP,ERP
+2141,Usuario informou: Erro no envio de informacoes,Integracao
+2124,Setor solicitante identificou: Falha na integracao com API,Integracao
+2176,Setor solicitante identificou: Tela demora para responder,Performance
+2064,Setor solicitante identificou: Falha ao redefinir senha,Acesso
+2084,Setor solicitante identificou: Erro de conexao com SQL Server,Banco de Dados
+2149,Usuario informou: API retorna erro na requisicao,Integracao
+2101,Usuario informou: Problema na integridade dos dados,Banco de Dados
+2156,Setor solicitante identificou: Integracao de estoque interrompida,Integracao
+2073,Usuario informou: Login nao reconhecido,Acesso
+2028,Setor solicitante identificou: Erro ao cancelar nota fiscal,ERP
+2185,Usuario informou: Aplicacao congela durante operacao,Performance
+2113,Usuario informou: Consulta SQL retorna erro,Banco de Dados
+2052,Setor solicitante identificou: Conta de usuario bloqueada,Acesso
+2175,Durante o atendimento foi relatado: Tela demora para responder,Performance
+2005,Usuario informou: Falha ao cadastrar fornecedor,ERP
+2030,Equipe de suporte registrou: Problema no cadastro de produtos,ERP
+2184,Setor solicitante identificou: Processamento muito lento,Performance
+2100,Setor solicitante identificou: Falha na execucao de trigger,Banco de Dados
+2099,Durante o atendimento foi relatado: Falha na execucao de trigger,Banco de Dados
+2132,Setor solicitante identificou: Erro na comunicacao entre sistemas,Integracao
+2125,Usuario informou: Pedidos nao sincronizam,Integracao
+2199,Durante o atendimento foi relatado: Processo demora para finalizar,Performance
+2135,Durante o atendimento foi relatado: Falha na integracao de notas fiscais,Integracao
+2179,Durante o atendimento foi relatado: Sistema apresenta consumo elevado de memoria,Performance
+2121,Usuario informou: Falha na integracao com API,Integracao
+2035,Durante o atendimento foi relatado: Falha ao gerar relatorio contabil,ERP
+2049,Usuario informou: Conta de usuario bloqueada,Acesso
+2170,Equipe de suporte registrou: Aplicacao apresenta travamentos,Performance
+2139,Durante o atendimento foi relatado: Dados nao chegam ao sistema externo,Integracao
+2150,Equipe de suporte registrou: API retorna erro na requisicao,Integracao
+2133,Usuario informou: Falha na integracao de notas fiscais,Integracao
+2128,Setor solicitante identificou: Pedidos nao sincronizam,Integracao
+2022,Equipe de suporte registrou: Falha ao calcular impostos,ERP
+2082,Equipe de suporte registrou: Erro de conexao com SQL Server,Banco de Dados
+2078,Equipe de suporte registrou: Usuario nao consegue entrar no portal,Acesso
+2010,Equipe de suporte registrou: Problema no fechamento financeiro,ERP
+2083,Durante o atendimento foi relatado: Erro de conexao com SQL Server,Banco de Dados
+2165,Usuario informou: Relatorio demora para carregar,Performance
+2120,Setor solicitante identificou: Erro de transacao no banco de dados,Banco de Dados
+2090,Equipe de suporte registrou: Banco de dados indisponivel,Banco de Dados
+2069,Usuario informou: Problema com perfil de usuario,Acesso
+2054,Equipe de suporte registrou: Erro de autenticacao,Acesso
+2091,Durante o atendimento foi relatado: Banco de dados indisponivel,Banco de Dados
+2095,Durante o atendimento foi relatado: Erro em procedimento armazenado,Banco de Dados
+2042,Equipe de suporte registrou: Usuario nao consegue fazer login,Acesso
+2094,Equipe de suporte registrou: Erro em procedimento armazenado,Banco de Dados
+2117,Usuario informou: Erro de transacao no banco de dados,Banco de Dados
+2200,Setor solicitante identificou: Processo demora para finalizar,Performance
+2158,Equipe de suporte registrou: Erro na transferencia de arquivos,Integracao
+2026,Equipe de suporte registrou: Erro ao cancelar nota fiscal,ERP
+2181,Usuario informou: Processamento muito lento,Performance
+2148,Setor solicitante identificou: Falha no processamento de mensagens,Integracao
+2075,Durante o atendimento foi relatado: Login nao reconhecido,Acesso
+2059,Durante o atendimento foi relatado: Usuario sem permissao,Acesso
+2153,Usuario informou: Integracao de estoque interrompida,Integracao
+2018,Equipe de suporte registrou: Pedido nao aparece no ERP,ERP
+2050,Equipe de suporte registrou: Conta de usuario bloqueada,Acesso
+2093,Usuario informou: Erro em procedimento armazenado,Banco de Dados
+2076,Setor solicitante identificou: Login nao reconhecido,Acesso
+2142,Equipe de suporte registrou: Erro no envio de informacoes,Integracao
+2021,Usuario informou: Falha ao calcular impostos,ERP
+2097,Usuario informou: Falha na execucao de trigger,Banco de Dados
+2032,Setor solicitante identificou: Problema no cadastro de produtos,ERP
+2138,Equipe de suporte registrou: Dados nao chegam ao sistema externo,Integracao
+2118,Equipe de suporte registrou: Erro de transacao no banco de dados,Banco de Dados
+2012,Setor solicitante identificou: Problema no fechamento financeiro,ERP
+2068,Setor solicitante identificou: Acesso negado ao sistema,Acesso
+2089,Usuario informou: Banco de dados indisponivel,Banco de Dados
+2092,Setor solicitante identificou: Banco de dados indisponivel,Banco de Dados
+2025,Usuario informou: Erro ao cancelar nota fiscal,ERP
+2098,Equipe de suporte registrou: Falha na execucao de trigger,Banco de Dados
+2183,Durante o atendimento foi relatado: Processamento muito lento,Performance
+2191,Durante o atendimento foi relatado: Tempo de resposta elevado,Performance
+2087,Durante o atendimento foi relatado: Falha ao executar consulta SQL,Banco de Dados
+2182,Equipe de suporte registrou: Processamento muito lento,Performance
+2040,Setor solicitante identificou: Erro na baixa de titulos,ERP
+2169,Usuario informou: Aplicacao apresenta travamentos,Performance
+2088,Setor solicitante identificou: Falha ao executar consulta SQL,Banco de Dados
+2186,Equipe de suporte registrou: Aplicacao congela durante operacao,Performance
+2041,Usuario informou: Usuario nao consegue fazer login,Acesso
+2002,Equipe de suporte registrou: Erro ao emitir nota fiscal,ERP
+2072,Setor solicitante identificou: Problema com perfil de usuario,Acesso
+2151,Durante o atendimento foi relatado: API retorna erro na requisicao,Integracao
+2115,Durante o atendimento foi relatado: Consulta SQL retorna erro,Banco de Dados
+2057,Usuario informou: Usuario sem permissao,Acesso
+2108,Setor solicitante identificou: Erro ao realizar backup do banco,Banco de Dados
+2192,Setor solicitante identificou: Tempo de resposta elevado,Performance
+2167,Durante o atendimento foi relatado: Relatorio demora para carregar,Performance
+2051,Durante o atendimento foi relatado: Conta de usuario bloqueada,Acesso
+2144,Setor solicitante identificou: Erro no envio de informacoes,Integracao
+2198,Equipe de suporte registrou: Processo demora para finalizar,Performance
+2155,Durante o atendimento foi relatado: Integracao de estoque interrompida,Integracao
+2130,Equipe de suporte registrou: Erro na comunicacao entre sistemas,Integracao
+2060,Setor solicitante identificou: Usuario sem permissao,Acesso
+2056,Setor solicitante identificou: Erro de autenticacao,Acesso
+2024,Setor solicitante identificou: Falha ao calcular impostos,ERP
+2008,Setor solicitante identificou: Falha ao cadastrar fornecedor,ERP
+2009,Usuario informou: Problema no fechamento financeiro,ERP
+2109,Usuario informou: Falha na restauracao do banco,Banco de Dados
+2152,Setor solicitante identificou: API retorna erro na requisicao,Integracao
+2023,Durante o atendimento foi relatado: Falha ao calcular impostos,ERP
+2140,Setor solicitante identificou: Dados nao chegam ao sistema externo,Integracao
+2174,Equipe de suporte registrou: Tela demora para responder,Performance
+2027,Durante o atendimento foi relatado: Erro ao cancelar nota fiscal,ERP
+2189,Usuario informou: Tempo de resposta elevado,Performance
+2036,Setor solicitante identificou: Falha ao gerar relatorio contabil,ERP
+2058,Equipe de suporte registrou: Usuario sem permissao,Acesso
+2063,Durante o atendimento foi relatado: Falha ao redefinir senha,Acesso
+2071,Durante o atendimento foi relatado: Problema com perfil de usuario,Acesso
+2190,Equipe de suporte registrou: Tempo de resposta elevado,Performance
+2007,Durante o atendimento foi relatado: Falha ao cadastrar fornecedor,ERP
+2029,Usuario informou: Problema no cadastro de produtos,ERP
+2164,Setor solicitante identificou: Sistema apresenta lentidao,Performance

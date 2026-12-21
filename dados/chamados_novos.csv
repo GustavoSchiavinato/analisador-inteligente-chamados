@@ -1,0 +1,26 @@
+id,descricao,categoria
+3001,O fechamento mensal apresenta divergencia nos valores,ERP
+3002,Nao consigo finalizar o faturamento dos pedidos,ERP
+3003,O calculo tributario apresenta valores incorretos,ERP
+3004,A rotina de contas a pagar nao finaliza,ERP
+3005,O saldo do estoque nao corresponde as movimentacoes,ERP
+3006,O colaborador perdeu acesso ao portal,Acesso
+3007,O sistema informa credenciais invalidas,Acesso
+3008,Preciso liberar um novo perfil de usuario,Acesso
+3009,A conta foi bloqueada depois de varias tentativas,Acesso
+3010,Nao consigo autenticar com minha senha,Acesso
+3011,A procedure retorna erro durante o processamento,Banco de Dados
+3012,Ocorreu um deadlock durante a transacao,Banco de Dados
+3013,Uma tabela apresenta violacao de chave estrangeira,Banco de Dados
+3014,O job de backup falhou durante a madrugada,Banco de Dados
+3015,O banco apresenta erro ao executar uma consulta,Banco de Dados
+3016,Os pedidos nao foram enviados ao sistema parceiro,Integracao
+3017,O servico de comunicacao parou de transmitir dados,Integracao
+3018,A API do fornecedor retorna erro de resposta,Integracao
+3019,Os arquivos de retorno nao foram processados,Integracao
+3020,A sincronizacao entre plataformas foi interrompida,Integracao
+3021,A consulta de produtos demora muito para responder,Performance
+3022,O processamento do lote esta demorando demais,Performance
+3023,A tela fica congelada durante a navegacao,Performance
+3024,O tempo de carregamento aumentou significativamente,Performance
+3025,A aplicacao fica lenta quando muitos usuarios acessam,Performance
