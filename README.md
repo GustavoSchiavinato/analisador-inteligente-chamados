@@ -1,63 +1,93 @@
 # 🎯 Analisador Inteligente de Chamados
 
-### Sistema de análise de incidentes com Python, SQL Server e Inteligência Artificial
+### 🌎 Idiomas disponíveis
 
-Projeto desenvolvido para demonstrar conhecimentos em
-análise de sistemas, sustentação de aplicações, banco de dados,
-automação e Machine Learning.
+[🇧🇷 Português](README.md) |
+[🇺🇸 English](README.en.md) |
+[🇪🇸 Español](README.es.md)
 
 ---
 
-## 📌 Sobre o projeto
+## 📌 Sobre o Projeto
 
-O Analisador Inteligente de Chamados é uma aplicação
-desenvolvida em Python para auxiliar na análise e
-classificação de incidentes técnicos.
+O **Analisador Inteligente de Chamados** é um projeto
+pessoal desenvolvido para aplicar Python, SQL Server
+e técnicas de Machine Learning na análise e classificação
+de incidentes técnicos.
 
-O sistema utiliza SQL Server para armazenar chamados,
-Streamlit para apresentar indicadores e Scikit-learn
-para realizar classificações automáticas.
+O projeto combina conhecimentos de análise de sistemas,
+sustentação de aplicações, banco de dados e automação.
 
-O objetivo é demonstrar como técnicas de Inteligência
-Artificial podem apoiar atividades de sustentação de sistemas.
+Seu objetivo é explorar como a Inteligência Artificial
+pode auxiliar na organização e classificação de chamados
+em ambientes de TI.
+
+**Status:** Protótipo funcional em desenvolvimento.
 
 ---
 
 ## 🚀 Funcionalidades
 
-- Consulta de chamados no SQL Server.
-- Dashboard interativo com Streamlit.
-- Indicadores de chamados.
+- Consulta de chamados armazenados no SQL Server.
+- Dashboard interativo desenvolvido com Streamlit.
+- Indicadores operacionais de chamados.
 - Gráficos por categoria e prioridade.
 - Filtros por categoria, prioridade e status.
 - Classificação automática de incidentes.
-- Exibição da categoria sugerida pela IA.
+- Sugestão de categorias utilizando Machine Learning.
 - Exibição da pontuação estimada pelo modelo.
-- Identificação de classificações que precisam de revisão manual.
+- Identificação de classificações que precisam de revisão humana.
 
 ---
 
-## 🛠️ Tecnologias utilizadas
+## 🛠️ Tecnologias Utilizadas
 
 | Tecnologia | Aplicação |
 |------------|-----------|
-| Python | Desenvolvimento |
-| SQL Server | Banco de dados |
-| Pandas | Manipulação de dados |
+| Python | Desenvolvimento e automação |
+| SQL Server | Armazenamento dos chamados |
+| Pandas | Manipulação e análise de dados |
 | Scikit-learn | Machine Learning |
-| Streamlit | Dashboard |
+| Streamlit | Dashboard interativo |
 | Joblib | Persistência do modelo |
 | Visual Studio Code | Ambiente de desenvolvimento |
-| GitHub | Versionamento e portfólio |
+| GitHub | Versionamento e documentação |
 
 ---
 
-## 🧠 Inteligência Artificial
+## 📊 Dashboard
 
-O projeto utiliza um modelo de Machine Learning
-para classificar descrições de chamados técnicos.
+O dashboard apresenta informações operacionais
+sobre os chamados cadastrados no banco de dados.
 
-As categorias utilizadas são:
+### 📈 Visão Geral
+
+- Total de chamados.
+- Quantidade de chamados abertos.
+- Chamados de prioridade alta.
+- Distribuição por categoria.
+- Distribuição por prioridade.
+
+![Dashboard principal](imagens/dashboard.png)
+
+### 🔎 Filtros Interativos
+
+O sistema permite consultar chamados utilizando:
+
+- Categoria.
+- Prioridade.
+- Status.
+
+![Filtros interativos](imagens/filtros.png)
+
+---
+
+## 🤖 Inteligência Artificial
+
+O sistema utiliza Machine Learning para sugerir
+categorias com base na descrição de incidentes.
+
+### Categorias disponíveis
 
 - ERP
 - Acesso
@@ -65,84 +95,67 @@ As categorias utilizadas são:
 - Integração
 - Performance
 
-### Exemplo de classificação
+### Exemplo de Classificação
 
-Descrição:
+**Descrição do incidente:**
 
 "O usuário não consegue acessar o sistema após alterar a senha."
 
-Resultado experimental:
+**Resultado experimental:**
 
-Categoria sugerida: Acesso
+- Categoria sugerida: Acesso.
+- Pontuação estimada: 66,50%.
 
-Pontuação estimada: 66,50%
+![Classificação inteligente](imagens/classificacao-ia.png)
 
-A pontuação exibida é produzida pelo modelo e não
-representa uma garantia de classificação correta.
+A pontuação apresentada não representa
+uma garantia de classificação correta.
 
----
-
-## 📊 Resultados experimentais
-
-Durante o desenvolvimento, foram realizados testes
-para acompanhar o comportamento do classificador.
-
-### Avaliação exploratória
-
-- Registros de treinamento: 180
-- Registros de teste: 40
-- Acurácia observada: 60%
-- Classificações corretas: 24
-- Classificações incorretas: 16
-
-### Avaliação com exemplos reservados
-
-- Chamados avaliados: 5
-- Classificações corretas: 4
-- Acurácia observada: 80%
-
-Esses resultados são experimentais.
-
-O conjunto reservado contém apenas cinco exemplos,
-quantidade insuficiente para estimar o desempenho real
-do modelo em produção.
-
-Também será necessário realizar avaliações adicionais
-com chamados inéditos e dados mais representativos.
+A classificação deve ser validada antes
+de qualquer utilização operacional.
 
 ---
 
-## 📈 Dashboard
+## 📈 Resultados Experimentais
 
-O dashboard apresenta:
+Durante o desenvolvimento, foram realizados
+experimentos com registros sintéticos de chamados.
 
-- Total de chamados cadastrados.
-- Quantidade de chamados abertos.
-- Chamados de prioridade alta.
-- Distribuição de chamados por categoria.
-- Distribuição de chamados por prioridade.
-- Consulta de chamados com filtros.
-- Classificação de incidentes com IA.
+### Avaliação Exploratória
 
-A interface foi desenvolvida utilizando Streamlit.
+| Indicador | Resultado |
+|-----------|-----------|
+| Registros de treinamento | 180 |
+| Registros de teste | 40 |
+| Acurácia observada | 60% |
+| Classificações corretas | 24 |
+| Classificações incorretas | 16 |
+
+### Avaliação com Exemplos Reservados
+
+| Indicador | Resultado |
+|-----------|-----------|
+| Exemplos avaliados | 5 |
+| Classificações corretas | 4 |
+| Acurácia observada | 80% |
+
+### Limitações
+
+Os resultados são experimentais e foram obtidos
+utilizando dados sintéticos.
+
+A avaliação exploratória utilizou um conjunto
+já analisado durante o desenvolvimento.
+
+Os cinco exemplos reservados são insuficientes
+para estimar o desempenho real do modelo.
+
+Novas avaliações com dados inéditos e mais
+representativos são necessárias.
 
 ---
 
-### 📊 Visão geral do sistema
-
-![Dashboard principal](imagens/dashboard.png)
-
-### 🔎 Filtros interativos
-
-![Filtros de chamados](imagens/filtros.png)
-
-### 🤖 Classificação com Inteligência Artificial
-
-![Classificação automática de chamados](imagens/classificacao-ia.png)
-
----
-
-## 📁 Estrutura do projeto
+## 📁 Estrutura do Projeto
 
 ```text
 analisador-inteligente-chamados/
@@ -158,6 +171,11 @@ analisador-inteligente-chamados/
 |   |-- chamados_novos.csv
 |   |-- chamados_treinamento.csv
 |
+|-- imagens/
+|   |-- dashboard.png
+|   |-- filtros.png
+|   |-- classificacao-ia.png
+|
 |-- src/
 |   |-- analise_chamados.py
 |   |-- avaliar_ia.py
@@ -172,56 +190,101 @@ analisador-inteligente-chamados/
 |-- app.py
 |-- requirements.txt
 |-- README.md
+|-- README.en.md
+|-- README.es.md
 ```
 
 ---
 
-## ⚙️ Ambiente de execução
+## ⚙️ Ambiente de Execução
 
-O projeto foi desenvolvido em ambiente Windows,
-utilizando Python e SQL Server.
+O projeto foi desenvolvido utilizando Windows,
+Python e SQL Server.
 
-Para executar localmente, é necessário:
+### Pré-requisitos
 
-1. Ter Python instalado.
-2. Criar um ambiente virtual.
-3. Instalar as dependências do requirements.txt.
-4. Configurar a conexão com o SQL Server.
-5. Preparar o banco e os dados do projeto.
-6. Gerar o modelo de classificação.
+- Python.
+- SQL Server.
+- Microsoft ODBC Driver 17 for SQL Server.
+- Dependências Python do projeto.
+
+### Preparação
+
+1. Criar um ambiente virtual Python.
+2. Instalar as dependências do requirements.txt.
+3. Criar e configurar o banco de dados.
+4. Importar os dados de demonstração.
+5. Executar o treinamento do modelo.
+6. Iniciar o dashboard.
+
+### Instalação das Dependências
+
+```powershell
+python -m pip install -r requirements.txt
+```
+
+### Configuração do Banco
+
+A conexão utiliza autenticação integrada do SQL Server.
+
+O servidor e o banco podem ser configurados
+pelas variáveis de ambiente:
+
+```text
+SQL_SERVER
+SQL_DATABASE
+```
+
+### Treinamento do Modelo
+
+Após preparar os dados:
+
+```powershell
+python src/treinar_ia.py
+```
+
+O treinamento gera o arquivo:
+
+```text
+modelos/classificador_chamados.pkl
+```
 
 O modelo treinado não está incluído no repositório.
 
-Depois de preparar o ambiente e gerar o modelo,
-o dashboard pode ser iniciado com:
+### Executar o Dashboard
 
 ```powershell
 python -m streamlit run app.py
 ```
 
----
-
-## 🔒 Segurança e dados
-
-Os dados utilizados para demonstração são sintéticos.
-
-As configurações de conexão com o banco devem ser
-adequadas ao ambiente local.
-
-Senhas, tokens e outras credenciais não devem
-ser publicados no repositório.
+O dashboard fica disponível no endereço local
+informado pelo Streamlit.
 
 ---
 
-## 🔮 Melhorias futuras
+## 🔒 Segurança e Dados
+
+Os dados utilizados são sintéticos e destinados
+à demonstração das funcionalidades.
+
+O projeto não deve armazenar credenciais
+diretamente no código-fonte.
+
+A configuração de certificados e autenticação
+deve ser adequada ao ambiente utilizado.
+
+---
+
+## 🔮 Melhorias Futuras
 
 - Ampliar a base de treinamento.
-- Melhorar a avaliação do modelo.
-- Implementar classificação automática em novos chamados.
-- Criar indicadores adicionais de sustentação.
-- Adicionar análise de tendências.
-- Melhorar a experiência visual do dashboard.
-- Implementar relatórios gerenciais.
+- Melhorar a avaliação do classificador.
+- Trabalhar com chamados mais representativos.
+- Aprimorar indicadores operacionais.
+- Adicionar métricas de atendimento e SLA.
+- Implementar análise de tendências.
+- Evoluir a interface do dashboard.
+- Desenvolver relatórios gerenciais.
 
 ---
 
@@ -233,15 +296,23 @@ Analista de Sistemas com experiência em ERP,
 SQL Server, análise de incidentes e sustentação
 de aplicações.
 
-Projeto desenvolvido para aprimorar conhecimentos
-em Python, automação, análise de dados e
-Inteligência Artificial.
+Projeto pessoal desenvolvido para aprimorar
+conhecimentos em Python, automação, análise
+de dados e Inteligência Artificial.
 
 ---
 
-## 📄 Status
+## 📄 Status do Projeto
 
-Protótipo funcional em desenvolvimento.
+**Protótipo funcional em desenvolvimento.**
 
-O sistema demonstra a integração entre
+O projeto demonstra a integração entre
 Python, SQL Server, Streamlit e Machine Learning.
+
+---
+
+### 🌎 Documentação em outros idiomas
+
+[🇧🇷 Português](README.md) |
+[🇺🇸 English](README.en.md) |
+[🇪🇸 Español](README.es.md)
